@@ -39,6 +39,7 @@ npm run dev          # 화면과 /api 가 함께 뜬다
 ## Vercel 배포
 
 - 주소: https://jangwon-mvp.vercel.app (프로젝트 `jangwon-mvp`, 12/4 빈 프로젝트 배포·`/api/health` 확인)
-- 다시 배포: 이 폴더에서 `npx vercel deploy --prod`
+- 저장소: https://github.com/Justin-SJ-Hong/jangwon-mvp (**공개**, 이 `app/` 폴더만 올린다. `context/`·녹취·사진은 올리지 않는다)
+- 다시 배포: `main` 에 push 하면 Vercel 이 자동으로 배포한다(12/4 연결). 급하면 이 폴더에서 `npx vercel deploy --prod`
 - 환경변수: `DATABASE_URL` 은 Production·Preview 에 넣어 두었다. 신청 현황 페이지를 만들면 `ADMIN_PASSWORD` 도 넣고 다시 배포한다.
 - `vercel env pull` 은 쓰지 않는다. 로컬 `.env.local` 의 Neon 값을 덮어쓴다.
